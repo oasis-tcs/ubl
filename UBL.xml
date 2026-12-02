@@ -837,8 +837,11 @@
         <figure id="F-SIMPLE-FULFILMENT">
           <title>Simple Fulfilment</title>
           <mediaobject>
-            <imageobject>
-              <imagedata fileref="art/UBL-2.2-Fulfilment-1simple.png"/>
+            <imageobject role="html">
+              <imagedata fileref="art/web/UBL-2.2-Fulfilment-1simple.png"/>
+            </imageobject>
+            <imageobject role="fo">
+              <imagedata fileref="art/print/UBL-2.2-Fulfilment-1simple.png"/>
             </imageobject>
             <textobject>
               <phrase>[Simple Fulfilment Diagram]</phrase>
@@ -850,8 +853,11 @@
         <figure id="F-SPLIT-FULFILMENT">
           <title>Split Fulfilment</title>
           <mediaobject>
-            <imageobject>
-              <imagedata fileref="art/UBL-2.2-Fulfilment-2split.png"/>
+            <imageobject role="html">
+              <imagedata fileref="art/web/UBL-2.2-Fulfilment-2split.png"/>
+            </imageobject>
+            <imageobject role="fo">
+              <imagedata fileref="art/print/UBL-2.2-Fulfilment-2split.png"/>
             </imageobject>
             <textobject>
               <phrase>[Split Fulfilment Diagram]</phrase>
@@ -863,8 +869,11 @@
         <figure id="F-INTERMEDIARY-FULFILMENT">
           <title>Intermediary Fulfilment</title>
           <mediaobject>
-            <imageobject>
-              <imagedata fileref="art/UBL-2.2-Fulfilment-3intermediary.png"/>
+            <imageobject role="html">
+              <imagedata fileref="art/web/UBL-2.2-Fulfilment-3intermediary.png"/>
+            </imageobject>
+            <imageobject role="fo">
+              <imagedata fileref="art/print/UBL-2.2-Fulfilment-3intermediary.png"/>
             </imageobject>
             <textobject>
               <phrase>[Intermediary Fulfilment Diagram]</phrase>
@@ -879,8 +888,11 @@
         <figure id="F-CONSOLIDATED-FULFILMENT">
           <title>Consolidated Fulfilment</title>
           <mediaobject>
-            <imageobject>
-              <imagedata fileref="art/UBL-2.2-Fulfilment-4consolidated.png"/>
+            <imageobject role="html">
+              <imagedata fileref="art/web/UBL-2.2-Fulfilment-4consolidated.png"/>
+            </imageobject>
+            <imageobject role="fo">
+              <imagedata fileref="art/print/UBL-2.2-Fulfilment-4consolidated.png"/>
             </imageobject>
             <textobject>
               <phrase>[Consolidated Fulfilment Diagram]</phrase>
@@ -990,8 +1002,11 @@
             <figure id="F-COLLABORATIVE-PLANNING-FORECASTING-AND-REPLENISHMENT-STEPS-1-AND-2">
               <title>Collaborative Planning, Forecasting, and Replenishment steps 1 and 2</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.2-CPFR-Steps1-2.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.2-CPFR-Steps1-2.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.2-CPFR-Steps1-2.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Collaborative Planning, Forecasting, and Replenishment steps 1 &amp; 2 Diagram]</phrase>
@@ -1003,8 +1018,11 @@
             <figure id="F-ESTABLISH-COLLABORATIVE-RELATIONSHIPS">
               <title>Establish Collaborative Relationships</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.2-CPFR-EstablishingCollaborativeRelationships.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.2-CPFR-EstablishingCollaborativeRelationships.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.2-CPFR-EstablishingCollaborativeRelationships.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Establish Collaborative Relationships Diagram]</phrase>
@@ -1016,8 +1034,11 @@
             <figure id="F-CREATE-JOINT-BUSINESS-PLAN">
               <title>Create joint business plan</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.2-CPFR-CreateJointBusinessPlan.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.2-CPFR-CreateJointBusinessPlan.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.2-CPFR-CreateJointBusinessPlan.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Create joint business plan Diagram]</phrase>
@@ -1036,8 +1057,11 @@
             <figure id="F-COLLABORATIVE-PLANNING-FORECASTING-AND-REPLENISHMENT-STEPS-3-4-AND-5">
               <title>Collaborative Planning, Forecasting, and Replenishment steps 3, 4, and 5</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.2-CPFR-Steps3-4-5.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.2-CPFR-Steps3-4-5.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.2-CPFR-Steps3-4-5.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Collaborative Planning, Forecasting, and Replenishment steps 3, 4, and 5 Diagram]</phrase>
@@ -1050,8 +1074,11 @@
             <figure id="F-CREATE-SALES-FORECAST">
               <title>Create Sales Forecast</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.2-CPFR-CreatingSalesForecast.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.2-CPFR-CreatingSalesForecast.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.2-CPFR-CreatingSalesForecast.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Create Sales Forecast Diagram]</phrase>
@@ -1066,8 +1093,11 @@
             <figure id="F-EXCEPTION-HANDLING">
               <title>Exception Handling</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.2-CPFR-ExceptionHandling.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.2-CPFR-ExceptionHandling.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.2-CPFR-ExceptionHandling.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Exception Handling Diagram]</phrase>
@@ -1084,8 +1114,11 @@
             <figure id="F-COLLABORATIVE-PLANNING-FORECASTING-AND-REPLENISHMENT-STEPS-6-7-8-AND-9">
               <title>Collaborative Planning, Forecasting, and Replenishment steps 6, 7, 8 and 9</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.2-CPFR-Steps6-9.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.2-CPFR-Steps6-9.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.2-CPFR-Steps6-9.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Collaborative Planning, Forecasting, and Replenishment steps 6, 7, 8 and 9 Diagram]</phrase>
@@ -1098,8 +1131,11 @@
             <figure id="F-CREATE-ORDER-FORECAST">
               <title>Create Order Forecast</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.2-CPFR-CreateOrderForecast.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.2-CPFR-CreateOrderForecast.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.2-CPFR-CreateOrderForecast.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Create Order Forecast Diagram]</phrase>
@@ -1112,8 +1148,11 @@
             <figure id="F-IDENTIFYING-AND-RESOLVING-EXCEPTIONS-FOR-ORDER-FORECAST">
               <title>Identifying and Resolving Exceptions for Order Forecast</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.2-CPFR-IdentifyResolve.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.2-CPFR-IdentifyResolve.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.2-CPFR-IdentifyResolve.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Identifying and Resolving Exceptions for Order Forecast Diagram]</phrase>
@@ -1123,8 +1162,11 @@
             <figure id="F-EXCEPTION-MONITOR-DURING-EXECUTION">
               <title>Exception Monitor During Execution</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.2-CPFR-ExceptionMonitor.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.2-CPFR-ExceptionMonitor.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.2-CPFR-ExceptionMonitor.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Exception Monitor During Execution Diagram]</phrase>
@@ -1149,8 +1191,11 @@
             <figure id="F-PROCUREMENT-PROCESS">
               <title>Procurement Process</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.3-ProcurementProcess.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.3-ProcurementProcess.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.3-ProcurementProcess.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Procurement Process Diagram]</phrase>
@@ -1161,8 +1206,11 @@
             <figure id="F-PRE-AWARD-PROCESS">
               <title>Pre-award Process</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.3-Pre-awardProcess.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.3-Pre-awardProcess.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.3-Pre-awardProcess.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Pre-award Process Diagram]</phrase>
@@ -1179,8 +1227,11 @@
             <figure id="F-CONTRACT-INFORMATION-PREPARATION">
               <title>Contract Information Preparation</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.2-Tender-ContractInfoPrep.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.2-Tender-ContractInfoPrep.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.2-Tender-ContractInfoPrep.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Tendering Process Diagram]</phrase>
@@ -1195,8 +1246,11 @@
             <figure id="F-CONTRACT-INFORMATION-NOTIFICATION">
               <title>Contract Information Notification</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.2-Tender-ContractInfoNotify.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.2-Tender-ContractInfoNotify.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.2-Tender-ContractInfoNotify.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Contract Information Notification Diagram]</phrase>
@@ -1211,8 +1265,11 @@
             <figure id="F-INVITATION-TO-TENDER">
               <title>Invitation to Tender</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.2-Tender-Invitation.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.2-Tender-Invitation.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.2-Tender-Invitation.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Invitation to Tender Diagram]</phrase>
@@ -1227,8 +1284,11 @@
             <figure id="F-EXPRESSION-OF-INTEREST">
               <title>Expression of Interest</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.2-Tender-ExpressionOfInterest.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.2-Tender-ExpressionOfInterest.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.2-Tender-ExpressionOfInterest.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Expression of Interest Diagram]</phrase>
@@ -1243,8 +1303,11 @@
             <figure id="F-UNSUBSCRIBE-FROM-PROCEDURE">
               <title>Unsubscribe from Procedure</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.2-Tender-UnsubscribeFromProcedure.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.2-Tender-UnsubscribeFromProcedure.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.2-Tender-UnsubscribeFromProcedure.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Unsubscribe From Procedure Diagram]</phrase>
@@ -1260,8 +1323,11 @@
             <figure id="F-SUBMISSION-OF-QUALIFICATION-INFORMATION">
               <title>Submission of Qualification Information</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.2-Tender-QualificationInfo.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.2-Tender-QualificationInfo.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.2-Tender-QualificationInfo.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Submission of Qualification Information Diagram]</phrase>
@@ -1276,8 +1342,11 @@
             <figure id="F-QUALIFICATION-OF-INTEREST">
               <title>Qualification of Interest</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.2-Tender-QualificationApplication.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.2-Tender-QualificationApplication.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.2-Tender-QualificationApplication.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Qualification Application Diagram]</phrase>
@@ -1291,8 +1360,11 @@
             <figure id="F-ENQUIRY">
               <title>Enquiry</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.2-Enquiry.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.2-Enquiry.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.2-Enquiry.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Enquiry Diagram]</phrase>
@@ -1307,8 +1379,11 @@
             <figure id="F-SUBMISSION-OF-TENDERS">
               <title>Submission of Tenders</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.2-Tender-SubmissionOfTenders.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.2-Tender-SubmissionOfTenders.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.2-Tender-SubmissionOfTenders.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Submission of Tenders Diagram]</phrase>
@@ -1322,8 +1397,11 @@
             <figure id="F-TENDER-STATUS">
               <title>Tender Status</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.2-Tender-Status.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.2-Tender-Status.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.2-Tender-Status.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Tender Status Diagram]</phrase>
@@ -1337,8 +1415,11 @@
             <figure id="F-TENDER-WITHDRAWAL">
               <title>Tender Withdrawal</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.2-Tender-Withdrawal.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.2-Tender-Withdrawal.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.2-Tender-Withdrawal.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Tender Withdrawal Diagram]</phrase>
@@ -1354,8 +1435,11 @@
             <figure id="F-AWARD-NOTIFICATION">
               <title>Award Notification</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.2-Tender-AwardNotification.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.2-Tender-AwardNotification.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.2-Tender-AwardNotification.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Award Notification Diagram]</phrase>
@@ -1366,8 +1450,11 @@
             <figure id="F-AWARD-PUBLICATION">
               <title>Award Publication</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.2-Tender-AwardPublication.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.2-Tender-AwardPublication.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.2-Tender-AwardPublication.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Award Publication Diagram]</phrase>
@@ -1379,8 +1466,11 @@
             <figure id="F-GUARANTEE-DEPOSIT">
               <title>Guarantee Deposit</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.2-Tender-GuaranteeDeposit.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.2-Tender-GuaranteeDeposit.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.2-Tender-GuaranteeDeposit.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Guarantee Deposit Diagram]</phrase>
@@ -1395,8 +1485,11 @@
             <figure id="F-TENDER-CONTRACT-PRE-SIGNING-BY-INITIATING-PARTY">
               <title>Tender Contract Pre-signing by Initiating Party</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.3-Tender-Contract-Pre.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.3-Tender-Contract-Pre.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.3-Tender-Contract-Pre.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Tender Contract Pre-signing Diagram]</phrase>
@@ -1407,8 +1500,11 @@
             <figure id="F-TENDER-CONTRACT-POST-SIGNING-BY-INITIATING-PARTY">
               <title>Tender Contract Post-signing by Initiating Party</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.3-Tender-Contract-Post.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.3-Tender-Contract-Post.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.3-Tender-Contract-Post.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Tender Contract Post-signing Diagram]</phrase>
@@ -1508,8 +1604,11 @@
               <figure id="F-CREATE-CATALOGUE-PROCESS">
                 <title>Create Catalogue Process</title>
                 <mediaobject>
-                  <imageobject>
-                    <imagedata fileref="art/UBL-2.0-CreateCatalogueProcess.png"/>
+                  <imageobject role="html">
+                    <imagedata fileref="art/web/UBL-2.0-CreateCatalogueProcess.png"/>
+                  </imageobject>
+                  <imageobject role="fo">
+                    <imagedata fileref="art/print/UBL-2.0-CreateCatalogueProcess.png"/>
                   </imageobject>
                   <textobject>
                     <phrase>[Create Catalogue Diagram]</phrase>
@@ -1524,8 +1623,11 @@
               <figure id="F-UPDATE-ITEM-SPECIFICATION-PROCESS">
                 <title>Update Item Specification Process</title>
                 <mediaobject>
-                  <imageobject>
-                    <imagedata fileref="art/UBL-2.0-UpdateCatalogueItemSpecificationProcess.png"/>
+                  <imageobject role="html">
+                    <imagedata fileref="art/web/UBL-2.0-UpdateCatalogueItemSpecificationProcess.png"/>
+                  </imageobject>
+                  <imageobject role="fo">
+                    <imagedata fileref="art/print/UBL-2.0-UpdateCatalogueItemSpecificationProcess.png"/>
                   </imageobject>
                   <textobject>
                     <phrase>[Update Item Specification Diagram]</phrase>
@@ -1540,8 +1642,11 @@
               <figure id="F-UPDATE-CATALOGUE-PRICING-PROCESS">
                 <title>Update Catalogue Pricing Process</title>
                 <mediaobject>
-                  <imageobject>
-                    <imagedata fileref="art/UBL-2.0-UpdateCataloguePricingProcess.png"/>
+                  <imageobject role="html">
+                    <imagedata fileref="art/web/UBL-2.0-UpdateCataloguePricingProcess.png"/>
+                  </imageobject>
+                  <imageobject role="fo">
+                    <imagedata fileref="art/print/UBL-2.0-UpdateCataloguePricingProcess.png"/>
                   </imageobject>
                   <textobject>
                     <phrase>[Update Catalogue Pricing Diagram]</phrase>
@@ -1555,8 +1660,11 @@
               <figure id="F-DELETE-CATALOGUE-PROCESS">
                 <title>Delete Catalogue Process</title>
                 <mediaobject>
-                  <imageobject>
-                    <imagedata fileref="art/UBL-2.0-DeleteCatalogueProcess.png"/>
+                  <imageobject role="html">
+                    <imagedata fileref="art/web/UBL-2.0-DeleteCatalogueProcess.png"/>
+                  </imageobject>
+                  <imageobject role="fo">
+                    <imagedata fileref="art/print/UBL-2.0-DeleteCatalogueProcess.png"/>
                   </imageobject>
                   <textobject>
                     <phrase>[Delete Catalogue Diagram]</phrase>
@@ -1570,8 +1678,11 @@
               <figure id="F-PUNCH-OUT-SOURCING-PROCESS">
                 <title>Punch-out Sourcing Process</title>
                 <mediaobject>
-                  <imageobject>
-                    <imagedata fileref="art/UBL-2.0-SourcingPunchoutProcess.png"/>
+                  <imageobject role="html">
+                    <imagedata fileref="art/web/UBL-2.0-SourcingPunchoutProcess.png"/>
+                  </imageobject>
+                  <imageobject role="fo">
+                    <imagedata fileref="art/print/UBL-2.0-SourcingPunchoutProcess.png"/>
                   </imageobject>
                   <textobject>
                     <phrase>[Punch-out Sourcing Diagram]</phrase>
@@ -1591,8 +1702,11 @@
           <figure id="F-QUOTATION-PROCESS">
             <title>Quotation Process</title>
             <mediaobject>
-              <imageobject>
-                <imagedata fileref="art/UBL-2.0-SourcingBuyerInitiatedProcess.png"/>
+              <imageobject role="html">
+                <imagedata fileref="art/web/UBL-2.0-SourcingBuyerInitiatedProcess.png"/>
+              </imageobject>
+              <imageobject role="fo">
+                <imagedata fileref="art/print/UBL-2.0-SourcingBuyerInitiatedProcess.png"/>
               </imageobject>
               <textobject>
                 <phrase>[Quotation Diagram]</phrase>
@@ -1609,8 +1723,11 @@
             <figure id="F-ORDERING-PROCESS">
               <title>Ordering Process</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.3-OrderingProcess.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.3-OrderingProcess.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.3-OrderingProcess.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Ordering Diagram]</phrase>
@@ -1719,8 +1836,11 @@
               <figure id="F-INITIAL-STOCKING-OF-THE-AREA-BY-PRODUCER">
                 <title>Initial Stocking of the Area by Producer</title>
                 <mediaobject>
-                  <imageobject>
-                    <imagedata fileref="art/UBL-2.2-VMI-InitialStocking.png"/>
+                  <imageobject role="html">
+                    <imagedata fileref="art/web/UBL-2.2-VMI-InitialStocking.png"/>
+                  </imageobject>
+                  <imageobject role="fo">
+                    <imagedata fileref="art/print/UBL-2.2-VMI-InitialStocking.png"/>
                   </imageobject>
                   <textobject>
                     <phrase>[Initial Stocking of the Area by Producer Diagram]</phrase>
@@ -1734,8 +1854,11 @@
               <figure id="F-REPORT-OF-SALES-AND-INVENTORY-MOVEMENT">
                 <title>Report of Sales and Inventory Movement</title>
                 <mediaobject>
-                  <imageobject>
-                    <imagedata fileref="art/UBL-2.2-VMI-SalesAndInventoryMovement.png"/>
+                  <imageobject role="html">
+                    <imagedata fileref="art/web/UBL-2.2-VMI-SalesAndInventoryMovement.png"/>
+                  </imageobject>
+                  <imageobject role="fo">
+                    <imagedata fileref="art/print/UBL-2.2-VMI-SalesAndInventoryMovement.png"/>
                   </imageobject>
                   <textobject>
                     <phrase>[Report of Sales and Inventory Movement Diagram]</phrase>
@@ -1750,8 +1873,11 @@
               <figure id="F-PERMANENT-REPLENISHMENT">
                 <title>Permanent Replenishment</title>
                 <mediaobject>
-                  <imageobject>
-                    <imagedata fileref="art/UBL-2.2-VMI-PermanentReplenishment.png"/>
+                  <imageobject role="html">
+                    <imagedata fileref="art/web/UBL-2.2-VMI-PermanentReplenishment.png"/>
+                  </imageobject>
+                  <imageobject role="fo">
+                    <imagedata fileref="art/print/UBL-2.2-VMI-PermanentReplenishment.png"/>
                   </imageobject>
                   <textobject>
                     <phrase>[Permanent Replenishment Diagram]</phrase>
@@ -1765,8 +1891,11 @@
               <figure id="F-INVOICING-FOR-VENDOR-MANAGED-INVENTORY">
                 <title>Invoicing for Vendor Managed Inventory</title>
                 <mediaobject>
-                  <imageobject>
-                    <imagedata fileref="art/UBL-2.2-VMI-Invoicing.png"/>
+                  <imageobject role="html">
+                    <imagedata fileref="art/web/UBL-2.2-VMI-Invoicing.png"/>
+                  </imageobject>
+                  <imageobject role="fo">
+                    <imagedata fileref="art/print/UBL-2.2-VMI-Invoicing.png"/>
                   </imageobject>
                   <textobject>
                     <phrase>[Invoicing for Vendor Managed Inventory Diagram]</phrase>
@@ -1781,8 +1910,11 @@
               <figure id="F-RETURNS-INITIATED-BY-THE-PRODUCER">
                 <title>Returns Initiated by the Producer</title>
                 <mediaobject>
-                  <imageobject>
-                    <imagedata fileref="art/UBL-2.2-VMI-ReturnsByProducer.png"/>
+                  <imageobject role="html">
+                    <imagedata fileref="art/web/UBL-2.2-VMI-ReturnsByProducer.png"/>
+                  </imageobject>
+                  <imageobject role="fo">
+                    <imagedata fileref="art/print/UBL-2.2-VMI-ReturnsByProducer.png"/>
                   </imageobject>
                   <textobject>
                     <phrase>[Returns Initiated by the Producer Diagram]</phrase>
@@ -1796,8 +1928,11 @@
               <figure id="F-PRICE-ADJUSTMENTS">
                 <title>Price Adjustments</title>
                 <mediaobject>
-                  <imageobject>
-                    <imagedata fileref="art/UBL-2.2-VMI-PriceAdjustment.png"/>
+                  <imageobject role="html">
+                    <imagedata fileref="art/web/UBL-2.2-VMI-PriceAdjustment.png"/>
+                  </imageobject>
+                  <imageobject role="fo">
+                    <imagedata fileref="art/print/UBL-2.2-VMI-PriceAdjustment.png"/>
                   </imageobject>
                   <textobject>
                     <phrase>[Price Adjustments Diagram]</phrase>
@@ -1820,8 +1955,11 @@
               <figure id="F-TRANSFER-OF-BASE-ITEM-CATALOGUE">
                 <title>Transfer of Base Item Catalogue</title>
                 <mediaobject>
-                  <imageobject>
-                    <imagedata fileref="art/UBL-2.2-CRP-BaseArticleCatalogue.png"/>
+                  <imageobject role="html">
+                    <imagedata fileref="art/web/UBL-2.2-CRP-BaseArticleCatalogue.png"/>
+                  </imageobject>
+                  <imageobject role="fo">
+                    <imagedata fileref="art/print/UBL-2.2-CRP-BaseArticleCatalogue.png"/>
                   </imageobject>
                   <textobject>
                     <phrase>[Transfer of Base Item Catalogue Diagram]</phrase>
@@ -1836,8 +1974,11 @@
               <figure id="F-INITIAL-STOCKING-OF-THE-AREA-BY-RETAILER">
                 <title>Initial Stocking of the Area by Retailer</title>
                 <mediaobject>
-                  <imageobject>
-                    <imagedata fileref="art/UBL-2.2-CRP-InitialStockingByRetailer.png"/>
+                  <imageobject role="html">
+                    <imagedata fileref="art/web/UBL-2.2-CRP-InitialStockingByRetailer.png"/>
+                  </imageobject>
+                  <imageobject role="fo">
+                    <imagedata fileref="art/print/UBL-2.2-CRP-InitialStockingByRetailer.png"/>
                   </imageobject>
                   <textobject>
                     <phrase>[Initial Stocking of the Area by Retailer Diagram]</phrase>
@@ -1857,8 +1998,11 @@
               <figure id="F-REPORT-OF-SALES-AND-INVENTORY-MOVEMENTS">
                 <title>Report of Sales and Inventory Movements</title>
                 <mediaobject>
-                  <imageobject>
-                    <imagedata fileref="art/UBL-2.2-CRP-SalesAndInventoryMovement.png"/>
+                  <imageobject role="html">
+                    <imagedata fileref="art/web/UBL-2.2-CRP-SalesAndInventoryMovement.png"/>
+                  </imageobject>
+                  <imageobject role="fo">
+                    <imagedata fileref="art/print/UBL-2.2-CRP-SalesAndInventoryMovement.png"/>
                   </imageobject>
                   <textobject>
                     <phrase>[Report of Sales and Inventory Movements Diagram]</phrase>
@@ -1872,8 +2016,11 @@
               <figure id="F-INVOICING-FOR-CYCLIC-REPLENISHMENT-PROGRAM">
                 <title>Invoicing for Cyclic Replenishment Program</title>
                 <mediaobject>
-                  <imageobject>
-                    <imagedata fileref="art/UBL-2.2-CRP-Invoicing.png"/>
+                  <imageobject role="html">
+                    <imagedata fileref="art/web/UBL-2.2-CRP-Invoicing.png"/>
+                  </imageobject>
+                  <imageobject role="fo">
+                    <imagedata fileref="art/print/UBL-2.2-CRP-Invoicing.png"/>
                   </imageobject>
                   <textobject>
                     <phrase>[Invoicing for Cyclic Replenishment Program Diagram]</phrase>
@@ -1888,8 +2035,11 @@
               <figure id="F-SYNCHRONIZING-STOCK-INFORMATION">
                 <title>Synchronizing Stock Information</title>
                 <mediaobject>
-                  <imageobject>
-                    <imagedata fileref="art/UBL-2.2-CRP-Synchronizing.png"/>
+                  <imageobject role="html">
+                    <imagedata fileref="art/web/UBL-2.2-CRP-Synchronizing.png"/>
+                  </imageobject>
+                  <imageobject role="fo">
+                    <imagedata fileref="art/print/UBL-2.2-CRP-Synchronizing.png"/>
                   </imageobject>
                   <textobject>
                     <phrase>[Synchronizing of Stock Information Diagram]</phrase>
@@ -1904,8 +2054,11 @@
               <figure id="F-CHANGES-TO-THE-ITEM-CATALOGUE">
                 <title>Changes to the Item Catalogue</title>
                 <mediaobject>
-                  <imageobject>
-                    <imagedata fileref="art/UBL-2.2-CRP-ChangeArticleCatalogue.png"/>
+                  <imageobject role="html">
+                    <imagedata fileref="art/web/UBL-2.2-CRP-ChangeArticleCatalogue.png"/>
+                  </imageobject>
+                  <imageobject role="fo">
+                    <imagedata fileref="art/print/UBL-2.2-CRP-ChangeArticleCatalogue.png"/>
                   </imageobject>
                   <textobject>
                     <phrase>[Changes to the Item Catalogue Diagram]</phrase>
@@ -1930,8 +2083,11 @@
               <figure id="F-TRANSFER-OF-BASE-ARTICLE-CATALOGUE">
                 <title>Transfer of Base Article Catalogue</title>
                 <mediaobject>
-                  <imageobject>
-                    <imagedata fileref="art/UBL-2.2-ROCD-BaseArticleCatalogue.png"/>
+                  <imageobject role="html">
+                    <imagedata fileref="art/web/UBL-2.2-ROCD-BaseArticleCatalogue.png"/>
+                  </imageobject>
+                  <imageobject role="fo">
+                    <imagedata fileref="art/print/UBL-2.2-ROCD-BaseArticleCatalogue.png"/>
                   </imageobject>
                   <textobject>
                     <phrase>[Transfer of Base Article Catalogue Diagram]</phrase>
@@ -1945,8 +2101,11 @@
               <figure id="F-PERIODIC-TRANSFER-OF-ARTICLE-AVAILABILITY-INFORMATION">
                 <title>Periodic Transfer of Article Availability Information</title>
                 <mediaobject>
-                  <imageobject>
-                    <imagedata fileref="art/UBL-2.2-ROCD-ArticleAvailability.png"/>
+                  <imageobject role="html">
+                    <imagedata fileref="art/web/UBL-2.2-ROCD-ArticleAvailability.png"/>
+                  </imageobject>
+                  <imageobject role="fo">
+                    <imagedata fileref="art/print/UBL-2.2-ROCD-ArticleAvailability.png"/>
                   </imageobject>
                   <textobject>
                     <phrase>[Transfer of Article Availability Diagram]</phrase>
@@ -1962,8 +2121,11 @@
               <figure id="F-INITIAL-STOCKING-OF-THE-AREA-BY-PRODUCER-AND-RETAILER">
                 <title>Initial Stocking of the Area by Producer and Retailer</title>
                 <mediaobject>
-                  <imageobject>
-                    <imagedata fileref="art/UBL-2.2-ROCD-InitialStocking.png"/>
+                  <imageobject role="html">
+                    <imagedata fileref="art/web/UBL-2.2-ROCD-InitialStocking.png"/>
+                  </imageobject>
+                  <imageobject role="fo">
+                    <imagedata fileref="art/print/UBL-2.2-ROCD-InitialStocking.png"/>
                   </imageobject>
                   <textobject>
                     <phrase>[Initial Stocking of the Area Diagram]</phrase>
@@ -2025,8 +2187,11 @@
             <figure id="F-FULFILMENT-WITH-DESPATCH-ADVICE">
               <title>Fulfilment with Despatch Advice</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.2-FulfilmentDespatchAdviceProcess.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.2-FulfilmentDespatchAdviceProcess.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.2-FulfilmentDespatchAdviceProcess.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Fulfilment with Despatch Advice Diagram]</phrase>
@@ -2063,8 +2228,11 @@
             <figure id="F-FULFILMENT-WITH-RECEIPT-ADVICE">
               <title>Fulfilment with Receipt Advice</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.2-FulfilmentReceiptAdviceProcess.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.2-FulfilmentReceiptAdviceProcess.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.2-FulfilmentReceiptAdviceProcess.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Fulfilment with Receipt Advice Diagram]</phrase>
@@ -2109,8 +2277,11 @@
             <figure id="F-INITIATE-FREIGHT-MANAGEMENT-PROCESS">
               <title>Initiate Freight Management Process</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.2-InitiateFreightMgmtProcess.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.2-InitiateFreightMgmtProcess.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.2-InitiateFreightMgmtProcess.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Initiate Freight Management Process Diagram]</phrase>
@@ -2185,8 +2356,11 @@
             <figure id="F-WASTE-NOTIFICATION-PROCESS">
               <title>Waste Notification Process</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.5-WasteNotificationProcess.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.5-WasteNotificationProcess.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.5-WasteNotificationProcess.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Waste Notification Process Diagram]</phrase>
@@ -2197,8 +2371,11 @@
             <figure id="F-WASTE-MOVEMENT-PROCESS">
               <title>Waste Movement Process</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.5-WasteMovementProcess.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.5-WasteMovementProcess.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.5-WasteMovementProcess.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Waste Movement Process Diagram]</phrase>
@@ -2214,8 +2391,11 @@
           <figure id="F-MANIFEST-PROCESS">
             <title>Manifest Process</title>
             <mediaobject>
-              <imageobject>
-                <imagedata fileref="art/UBL-2.3-ManifestProcess.png"/>
+              <imageobject role="html">
+                <imagedata fileref="art/web/UBL-2.3-ManifestProcess.png"/>
+              </imageobject>
+              <imageobject role="fo">
+                <imagedata fileref="art/print/UBL-2.3-ManifestProcess.png"/>
               </imageobject>
               <textobject>
                 <phrase>[Manifest Diagram]</phrase>
@@ -2230,8 +2410,11 @@
           <figure id="F-FREIGHT-STATUS-REPORTING-PROCESS">
             <title>Freight Status Reporting Process</title>
             <mediaobject>
-              <imageobject>
-                <imagedata fileref="art/UBL-2.2-FreightStatusReporting.png"/>
+              <imageobject role="html">
+                <imagedata fileref="art/web/UBL-2.2-FreightStatusReporting.png"/>
+              </imageobject>
+              <imageobject role="fo">
+                <imagedata fileref="art/print/UBL-2.2-FreightStatusReporting.png"/>
               </imageobject>
               <textobject>
                 <phrase>[Freight Status Reporting Diagram]</phrase>
@@ -2249,8 +2432,11 @@
           <figure id="F-CERTIFICATION-OF-ORIGIN-OF-GOODS-PROCESS">
             <title>Certification of Origin of Goods Process</title>
             <mediaobject>
-              <imageobject>
-                <imagedata fileref="art/UBL-2.0-CertificationOfOriginOfGoodsProcess.png"/>
+              <imageobject role="html">
+                <imagedata fileref="art/web/UBL-2.0-CertificationOfOriginOfGoodsProcess.png"/>
+              </imageobject>
+              <imageobject role="fo">
+                <imagedata fileref="art/print/UBL-2.0-CertificationOfOriginOfGoodsProcess.png"/>
               </imageobject>
               <textobject>
                 <phrase>[Certification of Origin of Goods Diagram]</phrase>
@@ -2286,8 +2472,11 @@
             <figure id="F-EXPORT-CUSTOMS-DECLARATION-PROCESS">
               <title>Export Customs Declaration Process</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.3-ExportCustomsDeclarationProcess.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.3-ExportCustomsDeclarationProcess.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.3-ExportCustomsDeclarationProcess.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Export Customs Declaration Process Diagram]</phrase>
@@ -2304,8 +2493,11 @@
             <figure id="F-TRANSIT-CUSTOMS-DECLARATION-PROCESS">
               <title>Transit Customs Declaration Process</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.3-TransitDeclarationProcess.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.3-TransitDeclarationProcess.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.3-TransitDeclarationProcess.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Transit Customs Declaration Process Diagram]</phrase>
@@ -2322,8 +2514,11 @@
             <figure id="F-IMPORT-CUSTOMS-DECLARATION-PROCESS">
               <title>Import Customs Declaration Process</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.3-ImportDeclarationProcess.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.3-ImportDeclarationProcess.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.3-ImportDeclarationProcess.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Import Customs Declaration Process Diagram]</phrase>
@@ -2342,8 +2537,11 @@
             <figure id="F-GOODS-CERTIFICATE-PROCESS">
               <title>Goods Certificate Process</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.3-GoodsCertificateExportProcess.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.3-GoodsCertificateExportProcess.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.3-GoodsCertificateExportProcess.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Export Customs Declaration Process Diagram]</phrase>
@@ -2405,8 +2603,11 @@
               <figure id="F-GOODS-ITEM-PASSPORT-APPROVAL-PROCESS">
                 <title>Goods Item Passport Approval Process</title>
                 <mediaobject>
-                  <imageobject>
-                    <imagedata fileref="art/UBL-2.3-GoodsItemPassportApprovalProcess.png"/>
+                  <imageobject role="html">
+                    <imagedata fileref="art/web/UBL-2.3-GoodsItemPassportApprovalProcess.png"/>
+                  </imageobject>
+                  <imageobject role="fo">
+                    <imagedata fileref="art/print/UBL-2.3-GoodsItemPassportApprovalProcess.png"/>
                   </imageobject>
                   <textobject>
                     <phrase>[Goods Item Passport Approval Process Diagram]</phrase>
@@ -2423,8 +2624,11 @@
               <figure id="F-GOODS-ITEM-PASSPORT-PRESENTATION-PROCESS">
                 <title>Goods Item Passport Presentation Process</title>
                 <mediaobject>
-                  <imageobject>
-                    <imagedata fileref="art/UBL-2.3-GoodsItemPassportPresentationProcess.png"/>
+                  <imageobject role="html">
+                    <imagedata fileref="art/web/UBL-2.3-GoodsItemPassportPresentationProcess.png"/>
+                  </imageobject>
+                  <imageobject role="fo">
+                    <imagedata fileref="art/print/UBL-2.3-GoodsItemPassportPresentationProcess.png"/>
                   </imageobject>
                   <textobject>
                     <phrase>[Goods Item Passport Presentation Process Diagram]</phrase>
@@ -2440,8 +2644,11 @@
               <figure id="F-GOODS-ITEM-PASSPORT-RETURN-PROCESS">
                 <title>Goods Item Passport Return Process</title>
                 <mediaobject>
-                  <imageobject>
-                    <imagedata fileref="art/UBL-2.3-GoodsItemPassportReturnProcess.png"/>
+                  <imageobject role="html">
+                    <imagedata fileref="art/web/UBL-2.3-GoodsItemPassportReturnProcess.png"/>
+                  </imageobject>
+                  <imageobject role="fo">
+                    <imagedata fileref="art/print/UBL-2.3-GoodsItemPassportReturnProcess.png"/>
                   </imageobject>
                   <textobject>
                     <phrase>[Goods Item Passport Return Process Diagram]</phrase>
@@ -2459,8 +2666,11 @@
               <figure id="F-REQUEST-FOR-PROOF-OF-RE-EXPORTATION-PROCESS">
                 <title>Request For Proof Of Re-exportation Process</title>
                 <mediaobject>
-                  <imageobject>
-                    <imagedata fileref="art/UBL-2.3-RequestForProofOfReexportationProcess.png"/>
+                  <imageobject role="html">
+                    <imagedata fileref="art/web/UBL-2.3-RequestForProofOfReexportationProcess.png"/>
+                  </imageobject>
+                  <imageobject role="fo">
+                    <imagedata fileref="art/print/UBL-2.3-RequestForProofOfReexportationProcess.png"/>
                   </imageobject>
                   <textobject>
                     <phrase>[Request For Proof Of Re-exportation Process Diagram]</phrase>
@@ -2521,8 +2731,11 @@
             <figure id="F-THE-GENERIC-FREIGHT-MANAGEMENT-PROCESS">
               <title>The Generic Freight Management Process</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.2-IMFM-GenericIntermodalFreightProcess.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.2-IMFM-GenericIntermodalFreightProcess.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.2-IMFM-GenericIntermodalFreightProcess.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[The Generic Freight Management Process Diagram]</phrase>
@@ -2536,8 +2749,11 @@
             <figure id="F-THE-INTERMODAL-FREIGHT-MANAGEMENT-PROCESS">
               <title>The Intermodal Freight Management Process</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.2-IMFM-IntermodalFreightManagementProcess.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.2-IMFM-IntermodalFreightManagementProcess.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.2-IMFM-IntermodalFreightManagementProcess.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[The Intermodal Freight Management Process Diagram]</phrase>
@@ -2552,8 +2768,11 @@
             <figure id="F-TRANSPORT-SERVICE-DESCRIPTION">
               <title>Transport Service Description</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.2-IMFM-TransportServiceDescription.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.2-IMFM-TransportServiceDescription.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.2-IMFM-TransportServiceDescription.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Transport Service Description Diagram]</phrase>
@@ -2586,8 +2805,11 @@
             <figure id="F-TRANSPORT-EXECUTION-PLAN">
               <title>Transport Execution Plan</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.2-IMFM-BasicTransportExecutionPlan.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.2-IMFM-BasicTransportExecutionPlan.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.2-IMFM-BasicTransportExecutionPlan.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[TEP Diagram]</phrase>
@@ -2606,8 +2828,11 @@
             <figure id="F-GOODS-ITEM-ITINERARY">
               <title>Goods Item Itinerary</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.2-IMFM-GoodsItemItinerary.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.2-IMFM-GoodsItemItinerary.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.2-IMFM-GoodsItemItinerary.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[GII Diagram]</phrase>
@@ -2626,8 +2851,11 @@
             <figure id="F-TRANSPORT-PROGRESS-STATUS">
               <title>Transport Progress Status</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.2-IMFM-TransportProgressStatus.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.2-IMFM-TransportProgressStatus.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.2-IMFM-TransportProgressStatus.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[TPS Diagram]</phrase>
@@ -2642,8 +2870,11 @@
             <figure id="F-COMMON-TRANSPORTATION-REPORT">
               <title>Common Transportation Report</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.3-CommonTransportationReportProcess.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.3-CommonTransportationReportProcess.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.3-CommonTransportationReportProcess.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Common Transportation Report Progress]</phrase>
@@ -2754,8 +2985,11 @@
               <figure id="F-BILLING-WITH-CREDIT-NOTE-PROCESS">
                 <title>Billing with Credit Note Process</title>
                 <mediaobject>
-                  <imageobject>
-                    <imagedata fileref="art/UBL-2.5-BillingwithCreditNoteProcess.png"/>
+                  <imageobject role="html">
+                    <imagedata fileref="art/web/UBL-2.5-BillingwithCreditNoteProcess.png"/>
+                  </imageobject>
+                  <imageobject role="fo">
+                    <imagedata fileref="art/print/UBL-2.5-BillingwithCreditNoteProcess.png"/>
                   </imageobject>
                   <textobject>
                     <phrase>[Billing with Credit Note Diagram]</phrase>
@@ -2770,8 +3004,11 @@
               <figure id="F-BILLING-WITH-DEBIT-NOTE-PROCESS">
                 <title>Billing with Debit Note Process</title>
                 <mediaobject>
-                  <imageobject>
-                    <imagedata fileref="art/UBL-2.5-BillingwithDebitNoteProcess.png"/>
+                  <imageobject role="html">
+                    <imagedata fileref="art/web/UBL-2.5-BillingwithDebitNoteProcess.png"/>
+                  </imageobject>
+                  <imageobject role="fo">
+                    <imagedata fileref="art/print/UBL-2.5-BillingwithDebitNoteProcess.png"/>
                   </imageobject>
                   <textobject>
                     <phrase>[Billing with Debit Note Diagram]</phrase>
@@ -2793,8 +3030,11 @@
               <figure id="F-SELF-BILLING-WITH-CREDIT-NOTE-PROCESS">
                 <title>Self Billing with Credit Note Process</title>
                 <mediaobject>
-                  <imageobject>
-                    <imagedata fileref="art/UBL-2.0-SelfBillingwithCreditNoteProcess.png"/>
+                  <imageobject role="html">
+                    <imagedata fileref="art/web/UBL-2.0-SelfBillingwithCreditNoteProcess.png"/>
+                  </imageobject>
+                  <imageobject role="fo">
+                    <imagedata fileref="art/print/UBL-2.0-SelfBillingwithCreditNoteProcess.png"/>
                   </imageobject>
                   <textobject>
                     <phrase>[Self Billing with Credit Note Diagram]</phrase>
@@ -2811,8 +3051,11 @@
               <figure id="F-SELF-BILLING-WITH-SELF-BILLED-CREDIT-NOTE-PROCESS">
                 <title>Self Billing with Self Billed Credit Note Process</title>
                 <mediaobject>
-                  <imageobject>
-                    <imagedata fileref="art/UBL-2.0-SelfBillingwithSelfBilledCreditNoteProcess.png"/>
+                  <imageobject role="html">
+                    <imagedata fileref="art/web/UBL-2.0-SelfBillingwithSelfBilledCreditNoteProcess.png"/>
+                  </imageobject>
+                  <imageobject role="fo">
+                    <imagedata fileref="art/print/UBL-2.0-SelfBillingwithSelfBilledCreditNoteProcess.png"/>
                   </imageobject>
                   <textobject>
                     <phrase>[Self Billing with Self Billed Credit Note Diagram]</phrase>
@@ -2828,8 +3071,11 @@
             <figure id="F-REMINDER-FOR-PAYMENT-PROCESS">
               <title>Reminder for Payment Process</title>
               <mediaobject>
-                <imageobject>
-                  <imagedata fileref="art/UBL-2.0-ReminderForPaymentProcess.png"/>
+                <imageobject role="html">
+                  <imagedata fileref="art/web/UBL-2.0-ReminderForPaymentProcess.png"/>
+                </imageobject>
+                <imageobject role="fo">
+                  <imagedata fileref="art/print/UBL-2.0-ReminderForPaymentProcess.png"/>
                 </imageobject>
                 <textobject>
                   <phrase>[Reminder for Payment Diagram]</phrase>
@@ -2846,8 +3092,11 @@
           <figure id="F-UTILITY-BILLING-PROCESS">
             <title>Utility Billing Process</title>
             <mediaobject>
-              <imageobject>
-                <imagedata fileref="art/UBL-2.5-UtilityBillingProcess.png"/>
+              <imageobject role="html">
+                <imagedata fileref="art/web/UBL-2.5-UtilityBillingProcess.png"/>
+              </imageobject>
+              <imageobject role="fo">
+                <imagedata fileref="art/print/UBL-2.5-UtilityBillingProcess.png"/>
               </imageobject>
               <textobject>
                 <phrase>[Utility Billing Diagram]</phrase>
@@ -2861,8 +3110,11 @@
           <figure id="F-PAYMENT-NOTIFICATION-PROCESS">
             <title>Payment Notification Process</title>
             <mediaobject>
-              <imageobject>
-                <imagedata fileref="art/UBL-2.0-PaymentNotificationProcess.png"/>
+              <imageobject role="html">
+                <imagedata fileref="art/web/UBL-2.0-PaymentNotificationProcess.png"/>
+              </imageobject>
+              <imageobject role="fo">
+                <imagedata fileref="art/print/UBL-2.0-PaymentNotificationProcess.png"/>
               </imageobject>
               <textobject>
                 <phrase>[Payment Diagram]</phrase>
@@ -2876,8 +3128,11 @@
           <figure id="F-STATEMENT-PROCESS">
             <title>Statement Process</title>
             <mediaobject>
-              <imageobject>
-                <imagedata fileref="art/UBL-2.0-ReportStateofAccountsProcess.png"/>
+              <imageobject role="html">
+                <imagedata fileref="art/web/UBL-2.0-ReportStateofAccountsProcess.png"/>
+              </imageobject>
+              <imageobject role="fo">
+                <imagedata fileref="art/print/UBL-2.0-ReportStateofAccountsProcess.png"/>
               </imageobject>
               <textobject>
                 <phrase>[Statement Diagram]</phrase>
@@ -2899,8 +3154,11 @@
           <figure id="F-BUSINESS-CARD-PROCESS">
             <title>Business card process</title>
             <mediaobject>
-              <imageobject>
-                <imagedata fileref="art/UBL-2.2-BusinessCard.png"/>
+              <imageobject role="html">
+                <imagedata fileref="art/web/UBL-2.2-BusinessCard.png"/>
+              </imageobject>
+              <imageobject role="fo">
+                <imagedata fileref="art/print/UBL-2.2-BusinessCard.png"/>
               </imageobject>
               <textobject>
                 <phrase>[Business Card Diagram]</phrase>
@@ -2914,8 +3172,11 @@
           <figure id="F-DIGITAL-CAPABILITY-PROCESS">
             <title>Digital capability process</title>
             <mediaobject>
-              <imageobject>
-                <imagedata fileref="art/UBL-2.2-DigitalCapability.png"/>
+              <imageobject role="html">
+                <imagedata fileref="art/web/UBL-2.2-DigitalCapability.png"/>
+              </imageobject>
+              <imageobject role="fo">
+                <imagedata fileref="art/print/UBL-2.2-DigitalCapability.png"/>
               </imageobject>
               <textobject>
                 <phrase>[Digital Capability Diagram]</phrase>
@@ -2930,8 +3191,11 @@
           <figure id="F-BI-LATERAL-TPA-PROCESS">
             <title>Bi-lateral TPA process</title>
             <mediaobject>
-              <imageobject>
-                <imagedata fileref="art/UBL-2.2-DigitalAgreement.png"/>
+              <imageobject role="html">
+                <imagedata fileref="art/web/UBL-2.2-DigitalAgreement.png"/>
+              </imageobject>
+              <imageobject role="fo">
+                <imagedata fileref="art/print/UBL-2.2-DigitalAgreement.png"/>
               </imageobject>
               <textobject>
                 <phrase>[Digital Agreement Diagram]</phrase>
@@ -2953,8 +3217,11 @@
           <figure id="F-BUSINESS-INFORMATION-REGISTRATION-AND-NOTIFICATION-PROCESSES">
             <title>Business Information Registration and Notification processes</title>
             <mediaobject>
-              <imageobject>
-                <imagedata fileref="art/UBL-2.4-BusinessInformation.png"/>
+              <imageobject role="html">
+                <imagedata fileref="art/web/UBL-2.4-BusinessInformation.png"/>
+              </imageobject>
+              <imageobject role="fo">
+                <imagedata fileref="art/print/UBL-2.4-BusinessInformation.png"/>
               </imageobject>
               <textobject>
                 <phrase>[Business Information Registration and Notification Diagram]</phrase>
@@ -3241,8 +3508,11 @@
       <figure id="F-UBL-SCHEMA-DEPENDENCIES">
         <title>UBL Schema Dependencies</title>
         <mediaobject>
-          <imageobject>
-            <imagedata fileref="art/UBL-2.2-SchemaDependencies.png"/>
+          <imageobject role="html">
+            <imagedata fileref="art/web/UBL-2.2-SchemaDependencies.png"/>
+          </imageobject>
+          <imageobject role="fo">
+            <imagedata fileref="art/print/UBL-2.2-SchemaDependencies.png"/>
           </imageobject>
           <textobject>
             <phrase>[schema dependency diagram]</phrase>
@@ -4689,8 +4959,11 @@ xmlns="urn:oasis:names:specification:ubl:schema:xsd:TransportationStatus-2">
       <figure id="F-UBL-1.0-ORDER-TO-INVOICE-BUSINESS-PROCESS">
         <title>UBL 1.0 Order-to-Invoice Business Process</title>
         <mediaobject>
-          <imageobject>
-            <imagedata fileref="art/UBL-1.0-ProcurementProcess.png"/>
+          <imageobject role="html">
+            <imagedata fileref="art/web/UBL-1.0-ProcurementProcess.png"/>
+          </imageobject>
+          <imageobject role="fo">
+            <imagedata fileref="art/print/UBL-1.0-ProcurementProcess.png"/>
           </imageobject>
           <textobject>
             <phrase>[UBL 1.0 order-to-invoice diagram]</phrase>
@@ -5969,8 +6242,11 @@ xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2"
       <figure id="F-UBL-DATA-MODEL-REALIZATION">
         <title>UBL Data Model Realization</title>
         <mediaobject>
-          <imageobject>
-            <imagedata fileref="art/UBL-2.3-ModelRealization.png"/>
+          <imageobject role="html">
+            <imagedata fileref="art/web/UBL-2.3-ModelRealization.png"/>
+          </imageobject>
+          <imageobject role="fo">
+            <imagedata fileref="art/print/UBL-2.3-ModelRealization.png"/>
           </imageobject>
           <textobject>
             <phrase>[model realization diagram]</phrase>
@@ -6472,8 +6748,11 @@ xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2"
     <figure id="F-DATA-TYPE-QUALIFICATION-IN-UBL">
       <title>Data Type Qualification in UBL</title>
       <mediaobject>
-        <imageobject>
-          <imagedata fileref="art/UBL-2.2-UDT-QDT.png"/>
+        <imageobject role="html">
+          <imagedata fileref="art/web/UBL-2.2-UDT-QDT.png"/>
+        </imageobject>
+        <imageobject role="fo">
+          <imagedata fileref="art/print/UBL-2.2-UDT-QDT.png"/>
         </imageobject>
         <textobject>
           <phrase>[Data type qualification]</phrase>
@@ -6732,8 +7011,11 @@ No code list validation errors.</programlisting>
       <figure id="F-TWO-PHASE-DEFAULT-UBL-&version;-VALIDATION">
         <title>Two-phase Default UBL &version; Validation</title>
         <mediaobject>
-          <imageobject>
-            <imagedata fileref="art/UBL-2.2-DefaultValidation.png"/>
+          <imageobject role="html">
+            <imagedata fileref="art/web/UBL-2.2-DefaultValidation.png"/>
+          </imageobject>
+          <imageobject role="fo">
+            <imagedata fileref="art/print/UBL-2.2-DefaultValidation.png"/>
           </imageobject>
           <textobject>
             <phrase>[two-phase validation]</phrase>
@@ -7009,8 +7291,11 @@ No code list validation errors.</programlisting>
     <figure id="F-OPEN-EDI-OVERVIEW">
       <title>Open-edi Overview</title>
       <mediaobject>
-        <imageobject>
-          <imagedata fileref="art/UBL-2.2-Open-edi-Overview.png"/>
+        <imageobject role="html">
+          <imagedata fileref="art/web/UBL-2.2-Open-edi-Overview.png"/>
+        </imageobject>
+        <imageobject role="fo">
+          <imagedata fileref="art/print/UBL-2.2-Open-edi-Overview.png"/>
         </imageobject>
         <textobject>
           <phrase>[Open-edi Overview]</phrase>
@@ -7027,8 +7312,11 @@ No code list validation errors.</programlisting>
     <figure id="F-OPEN-EDI-APPLICATION">
       <title>Open-edi Application</title>
       <mediaobject>
-        <imageobject>
-          <imagedata fileref="art/UBL-2.2-Open-edi-Application.png"/>
+        <imageobject role="html">
+          <imagedata fileref="art/web/UBL-2.2-Open-edi-Application.png"/>
+        </imageobject>
+        <imageobject role="fo">
+          <imagedata fileref="art/print/UBL-2.2-Open-edi-Application.png"/>
         </imageobject>
         <textobject>
           <phrase>[Open-edi Application]</phrase>

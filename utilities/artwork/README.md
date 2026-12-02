@@ -4,17 +4,29 @@ The figures of the specification are drawn in [draw.io](https://www.drawio.com):
 **`images/<figure>.drawio` is each figure's source.** Every build renders them, before it
 packages the specification (`render.sh`, called by `build-common.sh`), into
 
-- `images/<figure>.svg`: the picture as real vector (text as text), the revisable file ISO asks for;
-- `art/<figure>.png`: for print, 600 dpi, at most 3425 px (5.7 in) wide, black and white (grey for
-  the illustrations and the few figures with a grey fill);
-- `htmlart/<figure>.png`: for the web, at most 750 px wide;
+- `art/svg/<figure>.svg`: the picture as real vector (text as text), the revisable file ISO asks for;
+- `art/print/<figure>.png`: for print, 600 dpi, at most 3425 px (5.7 in) wide, black and white (grey
+  for the illustrations and the few figures with a grey fill);
+- `art/web/<figure>.png`: for the web, at most 750 px wide;
 
-and the build goes on as before: `UBL.xml` points at `art/<figure>.png`. The rendered files are
+and the build goes on to publish them. `UBL.xml` names both PNGs of a figure, the web one first and
+the print one last:
+
+```xml
+<mediaobject>
+  <imageobject role="html"><imagedata fileref="art/web/<figure>.png"/></imageobject>
+  <imageobject role="fo"><imagedata fileref="art/print/<figure>.png"/></imageobject>
+  <textobject><phrase>[...]</phrase></textobject>
+</mediaobject>
+```
+
+The HTML takes the `html` one and the PDF the `fo` one, whatever their order; the ISO outputs
+Realta makes take the last one, so **the print PNG goes last**. The rendered files are
 committed too, so that the repository shows them; render again after an edit, and commit them with
 the drawing. Do not edit them by hand: the next build renders them from the drawing anyway.
 
-Rendered are the figures `UBL.xml` shows (`art/<figure>.png`) that have a drawing: a new figure is a
-new `images/<figure>.drawio` and its `art/<figure>.png` in `UBL.xml`. Another drawing in `images/` is
+Rendered are the figures `UBL.xml` shows (`art/print/<figure>.png`) that have a drawing: a new figure
+is a new `images/<figure>.drawio` and its two image objects in `UBL.xml`. Another drawing in `images/` is
 left as it is.
 
 ## Editing a figure
@@ -46,17 +58,17 @@ left as it is.
    conventions above, and that the file is in the form draw.io writes; after a script wrote one:
    `python3 utilities/artwork/drawio_format.py <file>`).
 6. Render and check: `bash utilities/artwork/render.sh` (it needs what the build installs, below).
-   Commit the drawing with its rendered files, `images/<figure>.drawio`, `images/<figure>.svg`,
-   `art/<figure>.png` and `htmlart/<figure>.png`, and only those: on another machine than the last
-   render's, the other figures' PNGs come out a fraction of a pixel apart (their text), which is not
-   a change (add yours by name, `git add images/<figure>.* art/<figure>.png htmlart/<figure>.png`;
-   then `git restore art htmlart` drops the rest).
+   Commit the drawing with its rendered files, `images/<figure>.drawio`, `art/svg/<figure>.svg`,
+   `art/print/<figure>.png` and `art/web/<figure>.png`, and only those: on another machine than the
+   last render's, the other figures' PNGs come out a fraction of a pixel apart (their text), which is
+   not a change (add yours by name, `git add images/<figure>.drawio art/*/<figure>.*`;
+   then `git restore art` drops the rest).
 
 ## The build
 
 `render.sh` renders the figures into a scratch folder and checks the result (`check_svg.py`: the
 drawing well-formed, the SVG real vector with its text as text, the PNGs' sizes and depth). Only a
-render that passes replaces the committed `images/*.svg`, `art/` and `htmlart/`; where the tools
+render that passes replaces the committed `art/svg/`, `art/print/` and `art/web/`; where the tools
 are missing, or the render fails (a drawing that is not well-formed, cut short, say, is refused, not
 drawn in part), the committed files are used, and the run says so (on GitHub, an annotation). Where
 a committed SVG is not what its drawing gives, the run says that too: render again and commit. (The
