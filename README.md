@@ -279,12 +279,15 @@ The `old2newDoc` version entities are always in play in the hub document, throug
 Please note the documentation above regarding `ATTENTION-new-entities.txt` and how to remove that file from the build process by replacing the authoring environment "old" entities with the build environment "new" entities.
 
 Subdirectories:
-- [`images`]( images ) - original revisable source vector artwork in `.svg` or `.drawio` (incomplete set of files because many originals have been lost; please add originals here using same base name as published)
-- [`art`]( art ) - high-res PNG artwork for print publishing (max width: 5.7in/14.5cm)
-  - at a resolution of 600dpi: max width: 3425 pixels
-  - at a resolution of 400dpi: max width: 2283 pixels
-  - at a resolution of 300dpi (minimum): max width: 1713 pixels
-- [`htmlart`]( htmlart ) - low-res PNG artwork for web publishing (max width: 750 pixels)
+- [`images`]( images ) - the source of every figure: its draw.io drawing, `<figure>.drawio`, named as the figure is published (see [Artwork](#artwork))
+- [`art`]( art ) - the figures, rendered from `images/`:
+  - [`art/print`]( art/print ) - high-res PNG artwork for print publishing (max width: 5.7in/14.5cm)
+    - at a resolution of 600dpi: max width: 3425 pixels
+    - at a resolution of 400dpi: max width: 2283 pixels
+    - at a resolution of 300dpi (minimum): max width: 1713 pixels
+  - [`art/web`]( art/web ) - low-res PNG artwork for web publishing (max width: 750 pixels)
+  - [`art/svg`]( art/svg ) - the figures as vector `.svg`, the revisable files ISO asks for (not published in the package)
+  - `UBL.xml` names both PNGs of each figure, the web one (`role="html"`) first and the print one (`role="fo"`) last: the HTML takes the web PNG, the PDF and the ISO outputs the print PNG; the package has `art/web/` and `art/print/` as the repository has them
 - [`os-UBL-2.0`]( os-UBL-2.0 ) - code list subdirectory copied from released version of UBL 2.0
 - [`os-UBL-2.1`]( os-UBL-2.1 ) - code list subdirectory copied from released version of UBL 2.1
 - [`os-UBL-2.2`]( os-UBL-2.2 ) - code list subdirectory copied from released version of UBL 2.2
@@ -305,27 +308,15 @@ Subdirectories:
 
 ### Artwork
 
-Image creation using the [`http://draw.io`](http://draw.io) tool:
-- copy [`UBL-2.3-Pre-awardProcess.drawio`](images/UBL-2.3-Pre-awardProcess.drawio ) as a starting point full-width image with your own file name
-- open the copy in [`http://draw.io`](http://draw.io) and modify it as required
-- save the vector file in the [`images`]( images ) directory
-- using the menu item File / Export as / Advanced...
-  - select PNG format
-  - set the DPI to 600 using "Custom"
-  - set the width of the image to a maximum 3425 pixels
-    - the zoom should be less than or equal to 100%
-    - of course if the image is not the full width of the page the width count can be less to proportionally less than 3425
-  - turn off the transparent background and any border width
-  - ![drawio advanced export dialogue box](drawio-export.png "drawio advanced export dialogue box")
-  - save the resulting high-res PNG file into the [`art`]( art ) directory
-  - copy the high-res PNG file into the [`htmlart`]( htmlart ) directory
-  - using [ GIMP ]( https://www.gimp.org/ ) or some other pixel image manipulation tool, scale the [`htmlart`]( htmlart ) copy to be a maximum width of 750 pixels (or proportionally smaller if desired) and 96 DPI
+Each figure is drawn in [draw.io](https://www.drawio.com): `images/<figure>.drawio` is its
+source, rendered into `art/svg/<figure>.svg`, `art/print/<figure>.png` and `art/web/<figure>.png`.
+The drawings were made from the UBL 2.5 figures and say what they said. On this branch the build
+publishes the committed renders as they are; after an edit, render them by hand. How to edit a
+figure, or add one, and how to render: [`utilities/artwork/README.md`](utilities/artwork/README.md).
 
 ### Preview results
 
 Intermediate edits saved to the local `UBL.xml` file can be previewed instantly in a browser on your computer. It is recommended that one do this to establish their edits are satisfactory before checking in to GitHub to trigger the published results. The preview does not regenerate the SYSTEM general entities, so it may be necessary to push your intermediate work to your branch in order to obtain replacement entity files for your repository from the published results.
-
-Note that the preview HTML presents the high-resolution PDF images, not the low-resolution HTML images and so the images are dramatically oversized in the browser window. This is not the case for the published HTML returned from GitHub.
 
 Once the XML has been opened in the browser, it is necessary only to refresh the browser window after each save of the XML edits. It is not necessary to go through again the drag-and-drop or open requests.
 

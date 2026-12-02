@@ -99,7 +99,6 @@
   <xsl:variable name="alldirs"
                 select="//directory except (:remove known exceptions:)
          (key('dir','archive-only-not-in-final-distribution')/(.,.//directory),
-          key('dir','art/artpdf')/(.,.//directory),
           key('dir','db')/(.,.//directory),
           key('dir','val/lib'),
           key('dir','endorsed')/ ( (.//directory) except
@@ -470,10 +469,9 @@
       
     <!--check artwork-->
     <xsl:variable name="art"
-                  select="key('dir','art')//file/@name
-                                 [not(.=('oasis-spec.css','OASISLogo.jpg'))]"/>
+                  select="key('dir','art/web')//file/@name"/>
     <xsl:variable name="artpdf"
-                  select="key('dir','art/artpdf')//file/@name"/>
+                  select="key('dir','art/print')//file/@name"/>
     <xsl:for-each select="$art[not(.=$artpdf)]">
       <xsl:text>HTML art not found in PDF art: </xsl:text>
       <xsl:value-of select="."/>
