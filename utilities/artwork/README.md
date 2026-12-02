@@ -75,7 +75,10 @@ It is wired into the build in two places:
   (a scratch file, from `mktemp`); after it, that file, if not empty, becomes `ARTWORK-PROBLEMS.txt`
   in the package. It is put there after Ant has finished, because a `.txt` file at the top of the
   package before then would make Ant skip its consistency check.
-- `.github/workflows/build.yml`, in the job `build`, between the steps `Dependencies` and `Build`;
+- `.github/workflows/build.yml`, in the job `build`: the step `Dependencies` installs, with the
+  build's other packages, Pillow (`python3-pil`), the Liberation fonts and the packages Chromium
+  needs (the list `playwright install-deps --dry-run chromium` gives for Playwright 1.56.1 on
+  Ubuntu 24.04); then, between `Dependencies` and `Build`, the browser itself,
   `continue-on-error`, so that a failed install still builds the specification, from the committed
   files, and says so in `ARTWORK-PROBLEMS.txt`:
 
@@ -90,9 +93,11 @@ It is wired into the build in two places:
         continue-on-error: true
         run: |
           npm install -g playwright@1.56.1
-          playwright install --with-deps chromium
-          sudo apt install -y fonts-liberation python3-pil
+          playwright install chromium
   ```
+
+  A newer Playwright can need other packages: take its list again from that command when moving
+  the pin.
 
 (`build.py`, the Python build, does not render: it uses the committed files. To render there too:
 `subprocess.run(["bash", "utilities/artwork/render.sh"])` before its Ant build, and the same steps in

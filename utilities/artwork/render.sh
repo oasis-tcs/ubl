@@ -17,7 +17,7 @@
 # problem, no file.
 #
 # Needs Node with playwright 1.56.1 and its Chromium, Python 3 with Pillow, and the Liberation fonts;
-# the build's workflow installs them (.github/workflows/build.yml, step "Artwork tools"). Fetches the
+# the build's workflow installs them (.github/workflows/build.yml, steps "Dependencies" and "Artwork tools"). Fetches the
 # pinned draw.io viewer (drawio-version.json) from GitHub once per machine.
 #
 #   bash utilities/artwork/render.sh [<problems file>]    from the repository's root, as build-common.sh does
