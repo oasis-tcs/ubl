@@ -54,19 +54,40 @@ jobs:
         java-package: jdk
 
     - name: Dependencies
-      # normally under a minute; when an Ubuntu package mirror stops answering,
-      # apt waits without end, so stop it rather than hold the runner for hours
+      # normally under a minute. An Ubuntu package mirror can slow to a trickle
+      # and stall without closing the connection (the runners' us-west-2 mirror,
+      # twice on 2026-12-02, at libreoffice-core), and apt then waits without
+      # end; so the packages are downloaded first, under a time limit, from
+      # Ubuntu's own archive when the runner's mirror is too slow, and only then
+      # installed. The step's timeout stays as the last resort.
       timeout-minutes: 10
       run: |
-        sudo apt update
+        # a connection that goes silent: give up after 30 s, and try again
+        printf 'Acquire::http::Timeout "30";\nAcquire::https::Timeout "30";\nAcquire::Retries "3";\n' \
+          | sudo tee /etc/apt/apt.conf.d/99-ubl-network > /dev/null
+        echo "The runner's Ubuntu mirrors (/etc/apt/apt-mirrors.txt):"
+        cat /etc/apt/apt-mirrors.txt || true
+        # use Ubuntu's own archive in place of the runner's mirrors
+        archive() {
+          echo "::warning title=Dependencies::$1: using archive.ubuntu.com in place of the runner's mirror"
+          echo 'http://archive.ubuntu.com/ubuntu/' | sudo tee /etc/apt/apt-mirrors.txt > /dev/null
+        }
+        sudo timeout 120 apt-get update \
+          || { archive "apt-get update did not finish in 2 minutes"; sudo apt-get update; }
         # LibreOffice is only used to convert spreadsheets from ODS to XLS, so
         # only its spreadsheet part is installed, without the desktop. The fonts
         # are the ones the full LibreOffice installs: XLS column widths are
         # worked out from font measurements, so the same fonts must be there.
-        sudo apt install -y aspell pandoc libreoffice-calc-nogui \
-          fonts-crosextra-caladea fonts-crosextra-carlito fonts-liberation-sans-narrow \
-          fonts-linuxlibertine fonts-noto-core fonts-noto-extra fonts-noto-mono \
-          fonts-noto-ui-core fonts-opensymbol fonts-sil-gentium fonts-sil-gentium-basic
+        packages="aspell pandoc libreoffice-calc-nogui
+          fonts-crosextra-caladea fonts-crosextra-carlito fonts-liberation-sans-narrow
+          fonts-linuxlibertine fonts-noto-core fonts-noto-extra fonts-noto-mono
+          fonts-noto-ui-core fonts-opensymbol fonts-sil-gentium fonts-sil-gentium-basic"
+        # download (about 220 MB, normally 15 s); a download stopped part-way
+        # keeps what it has, so the second one fetches only the rest
+        sudo timeout 180 apt-get install -y --download-only $packages \
+          || { archive "the download did not finish in 3 minutes"; sudo apt-get install -y --download-only $packages; }
+        # install what was downloaded: no network, nothing left to stall on
+        sudo apt-get install -y --no-download $packages
 
     - name: Set up Node
       continue-on-error: true
