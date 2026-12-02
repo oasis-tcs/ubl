@@ -1722,7 +1722,12 @@ file="${dir}/artefacts-${package}-${UBLstage}-${label}/INVALID-ASSEMBLED-HUB-XML
     </fileset>
     <fileset dir=".">
       <include name="realta-user-parameters.xml"/>
-      <include name="art/**"/>
+      <!--each figure in UBL.xml names its web PNG (role="html", art/web/) and
+          then its print PNG (role="fo", art/print/): the HTML takes the one,
+          the PDF the other, and the ISO outputs the last one, the print PNG.
+          art/svg/ is not sent: no output uses it-->
+      <include name="art/print/**"/>
+      <include name="art/web/**"/>
     </fileset>
   </zip>
   <!--create publishing outputs-->
@@ -1869,11 +1874,14 @@ file="${dir}/artefacts-${package}-${UBLstage}-${label}/INVALID-ASSEMBLED-HUB-XML
       <istrue value="${preview-made}"/>
     </or>
   </condition>
+  <!--the artwork, in the package as in the repository: art/web/ for the HTML
+      (UBL.xml's role="html"), art/print/ beside it (role="fo"); art/svg/ is
+      not published. README.md, "Subdirectories"-->
   <sequential if:set="html-supplemental-needed">
-    <mkdir dir="${dir}/hub-${package}-${UBLstage}-${label}/art"/>
+    <mkdir dir="${dir}/hub-${package}-${UBLstage}-${label}/art/web"/>
     <copy preservelastmodified="true"
-          todir="${dir}/hub-${package}-${UBLstage}-${label}/art">
-      <fileset dir="htmlart">
+          todir="${dir}/hub-${package}-${UBLstage}-${label}/art/web">
+      <fileset dir="art/web">
        <include name="*"/>
       </fileset>
     </copy>
@@ -1891,10 +1899,10 @@ file="${dir}/artefacts-${package}-${UBLstage}-${label}/INVALID-ASSEMBLED-HUB-XML
     </or>
   </condition>
   <sequential if:set="other-supplemental-needed">
-    <mkdir dir="${dir}/hub-${package}-${UBLstage}-${label}/art/artpdf"/>
+    <mkdir dir="${dir}/hub-${package}-${UBLstage}-${label}/art/print"/>
     <copy preservelastmodified="true"
-          todir="${dir}/hub-${package}-${UBLstage}-${label}/art/artpdf">
-      <fileset dir="art">
+          todir="${dir}/hub-${package}-${UBLstage}-${label}/art/print">
+      <fileset dir="art/print">
        <include name="*"/>
       </fileset>
     </copy>
