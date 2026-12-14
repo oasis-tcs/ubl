@@ -1,12 +1,12 @@
 <project default="-realta" xmlns:if="ant:if" xmlns:unless="ant:unless">
 
 <!--
-  2024-05-30 15:10z
+  2026-12-14 19:30Z
   
   This Ant project interacts with the Realta Server API using curl.
   
   Prerequisite: Ant library lib/ant-contrib-1.0b3.jar
-  Prerequisite: curl utility avaialble on the command path
+  Prerequisite: curl utility available on the command path
   
   Parameters:
   ${entrypoint} = API entry point
@@ -203,6 +203,9 @@
   <condition property="job-done">
     <and>
       <not>
+        <equals arg1="${status}" arg2="REQUESTED"/>
+      </not>
+      <not>
         <equals arg1="${status}" arg2="QUEUED"/>
       </not>
       <not>
@@ -215,14 +218,14 @@
     <echo message="Fetching log ${fileupload}.realta.txt"/>
     <exec executable="curl" errorproperty="errReturnLog"
           resultproperty="returnFetchLog"
-          output="${fileupload}.log.txt">
+          output="${fileupload}.realta.txt">
      <arg value="--request"/><arg value="GET"/>
      <arg value="--url"/>
      <arg value="https://${servername}/jobs/${jobid}/logs"/>
      <arg value="--location"/>
      <arg value="--header"/><arg value="authorization: Bearer ${token}"/>
     </exec>
-    <loadfile property="returnLogDisplay" srcfile="${fileupload}.log.txt"/>
+    <loadfile property="returnLogDisplay" srcfile="${fileupload}.realta.txt"/>
     <echo message="${returnLogDisplay}"/>
   
     <condition property="job-ready">
@@ -264,11 +267,18 @@
 </target>
 
 <target name="-realta-unpack-v2" unless="${skipunpack}">
-  <echo message="Unzipping ${fileupload}.realta.zip PDF/HTML results..."/>
-  <dirname property="targetdir" file="${fileupload}"/>
-  <unzip src="${fileupload}.realta.zip" dest="${targetdir}"/>
-  <echo message="Disposing of temporary ${fileupload}.realta.zip results..."/>
-  <delete file="${fileupload}.realta.zip"/>
+  <trycatch property="unpack-problem">
+    <try>
+      <echo message="Unzipping ${fileupload}.realta.zip PDF/HTML results..."/>
+      <dirname property="targetdir" file="${fileupload}"/>
+      <unzip src="${fileupload}.realta.zip" dest="${targetdir}"/>
+      <echo message="Disposing of temporary ${fileupload}.realta.zip results..."/>
+      <delete file="${fileupload}.realta.zip"/>
+    </try>
+    <catch>
+      <echo message="Results not unpacked: ${unpack-problem}"/>
+    </catch>
+  </trycatch>
 </target>
   
 <target name="-realta-cleanup-v2">
